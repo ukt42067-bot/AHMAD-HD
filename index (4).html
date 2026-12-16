@@ -1,0 +1,180 @@
+<!doctype html><html lang="ckb" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="apple-mobile-web-app-capable" content="yes"><title>Ahmad tv</title><link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="theme-color" content="#0f0f0f">
+<style>
+:root{--bg:#fff;--card:#f2f2f2;--tx:#0f0f0f;--mu:#606060;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0f0f0f;--card:#222;--tx:#f1f1f1;--mu:#aaa}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:14px system-ui,Tahoma,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--bg);padding:calc(8px + env(safe-area-inset-top)) 14px 0}.top{display:flex;gap:12px;align-items:center}.logo{font-size:21px;font-weight:900;white-space:nowrap;cursor:pointer}.logo i{font-style:normal;background:#f03;color:#fff;border-radius:8px;padding:1px 8px;margin-left:6px;font-size:14px}
+#q{flex:1;min-width:0;max-width:620px;margin:auto;border:1px solid #8885;border-radius:30px;padding:10px 16px;background:none;color:inherit;font:inherit}
+button,select{font:inherit;color:inherit;background:var(--card);border:0;border-radius:10px;padding:8px 13px;cursor:pointer}
+.chips{display:flex;gap:8px;overflow:auto;padding:10px 0;white-space:nowrap}.chips .on{background:var(--tx);color:var(--bg)}
+main{padding:8px 14px 60px;max-width:1700px;margin:auto}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:22px 12px}
+.card{background:none;padding:0;text-align:right;min-width:0}.th{display:grid;place-items:center;aspect-ratio:16/9;border-radius:12px;position:relative;overflow:hidden;color:#fff;font-size:26px;font-weight:900;transition:transform .15s}.card:hover .th{transform:scale(1.04)}.th img{max-width:70%;max-height:70%}.th em{position:absolute;left:6px;bottom:6px;background:#c00;border-radius:4px;padding:1px 5px;font:700 10px system-ui}
+.card b{display:block;margin-top:8px}.mu,small{color:var(--mu);font-size:12px}
+.watch{display:grid;gap:18px}@media(min-width:960px){.watch{grid-template-columns:minmax(0,1fr) 360px}}.frame{background:#000;border-radius:14px;overflow:hidden;aspect-ratio:16/9}video{width:100%;height:100%}.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+#rel .card{display:grid;grid-template-columns:160px 1fr;gap:10px;width:100%;margin-bottom:10px;align-items:start}#rel .th{font-size:18px}
+.list{background:var(--card);border-radius:14px;overflow:hidden}.row{display:flex;justify-content:space-between;gap:10px;padding:13px;border-bottom:1px solid #8883;color:inherit;text-decoration:none}
+.m{display:grid;grid-template-columns:1fr auto 1fr;align-items:center}.m img{width:22px;height:22px;vertical-align:middle}.sc{text-align:center;font-weight:800}.liv{color:#f03}
+</style><style>
+:root{--veil:rgba(255,255,255,.7);--glass:rgba(255,255,255,.8)}
+@media(prefers-color-scheme:dark){:root{--veil:rgba(8,10,14,.72);--glass:rgba(18,20,26,.8)}}
+body{background:none}html{background:var(--bg)}
+body::before,body::after{content:"";position:fixed;inset:0;z-index:-1}body::before{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2030%2020%27%20preserveAspectRatio%3D%27xMidYMid%20slice%27%3E%3Cpath%20fill%3D%27%23ed2024%27%20d%3D%27M0%200h30v7H0z%27/%3E%3Cpath%20fill%3D%27%23fff%27%20d%3D%27M0%206.67h30v6.66H0z%27/%3E%3Cpath%20fill%3D%27%23278e43%27%20d%3D%27M0%2013.33h30V20H0z%27/%3E%3Cpolygon%20fill%3D%27%23febd11%27%20points%3D%2715.00%2C5.40%2015.40%2C7.33%2016.36%2C5.60%2016.17%2C7.57%2017.59%2C6.20%2016.84%2C8.02%2018.60%2C7.13%2017.34%2C8.65%2019.28%2C8.32%2017.63%2C9.40%2019.59%2C9.66%2017.69%2C10.20%2019.48%2C11.02%2017.51%2C10.99%2018.98%2C12.30%2017.11%2C11.68%2018.13%2C13.37%2016.52%2C12.23%2017.00%2C14.14%2015.80%2C12.58%2015.69%2C14.55%2015.00%2C12.70%2014.31%2C14.55%2014.20%2C12.58%2013.00%2C14.14%2013.48%2C12.23%2011.87%2C13.37%2012.89%2C11.68%2011.02%2C12.30%2012.49%2C10.99%2010.52%2C11.02%2012.31%2C10.20%2010.41%2C9.66%2012.37%2C9.40%2010.72%2C8.32%2012.66%2C8.65%2011.40%2C7.13%2013.16%2C8.02%2012.41%2C6.20%2013.83%2C7.57%2013.64%2C5.60%2014.60%2C7.33%27/%3E%3C/svg%3E") center/cover}body::after{background:var(--veil)}
+header{background:var(--glass);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:3px solid;border-image:linear-gradient(90deg,#ed2024 33%,#fff 33% 66%,#278e43 66%) 1}
+.chips button{border-radius:30px;background:var(--glass)}.chips .on{background:linear-gradient(100deg,#ed2024,#278e43);color:#fff}
+.card{background:var(--glass);border:1px solid #8883;border-radius:18px;padding:7px 7px 10px;box-shadow:0 8px 24px #0002;transition:transform .15s}.card:hover{transform:translateY(-4px)}.card:hover .th{transform:none}
+.list,.bar,h2{background:var(--glass);border-radius:14px}h2{display:inline-block;padding:6px 14px}.bar{padding:8px}.frame{box-shadow:0 16px 50px #0006}
+</style><style>.hero{padding:22px;border-radius:22px;margin-bottom:16px;color:#fff;background:linear-gradient(120deg,#ed2024,#8d1418 40%,#278e43);box-shadow:0 12px 35px #0004}.hero b{display:block;font-size:30px}h2{border-inline-start:5px solid #febd11;margin-top:26px}.th em{animation:p 1.6s infinite}.th em.w{background:#555;animation:none}@keyframes p{50%{opacity:.55}}@media(prefers-reduced-motion:reduce){.th em{animation:none}}</style><style>a.card{display:block;color:inherit;text-decoration:none}</style><style>.m{grid-template-columns:1fr auto 1fr auto!important}#toast{position:fixed;top:calc(10px + env(safe-area-inset-top));left:10px;right:10px;z-index:20;display:grid;gap:8px;pointer-events:none}#toast div{background:#111;color:#fff;border-radius:14px;padding:13px;border-inline-start:5px solid #febd11}</style><style>:root[data-mode=dark]{--bg:#0f0f0f;--card:#222;--tx:#f1f1f1;--mu:#aaa;--veil:rgba(8,10,14,.72);--glass:rgba(18,20,26,.8);color-scheme:dark}:root[data-mode=light]{--bg:#fff;--card:#f2f2f2;--tx:#0f0f0f;--mu:#606060;--veil:rgba(255,255,255,.7);--glass:rgba(255,255,255,.8);color-scheme:light}:root[data-flag="0"] body::before{display:none}.chips .on,.hero{background:linear-gradient(110deg,var(--a1,#ed2024),var(--a2,#278e43))}.logo i{background:var(--a1,#f03)}.box{max-width:520px;margin:auto;padding:16px;border-radius:20px;background:var(--glass)}.f{display:block;width:100%;margin:0 0 8px;padding:12px;border-radius:12px;border:1px solid #8885;background:var(--card);color:var(--tx);font:inherit}.box button{margin-bottom:6px}</style></head><body><header><div class="top"><span class="logo" id="home"><i>▶</i>Ahmad tv</span><input id="q" placeholder="گەڕان بۆ کەناڵ"><button data-v="set" aria-label="ڕێکخستن">⚙️</button><button data-v="acc" aria-label="ئەکاونت">👤</button></div><div class="chips" id="cats"></div></header><main id="view"></main><div id="toast" role="status"></div>
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1.6.13/dist/hls.min.js"></script>
+<script>
+"use strict";
+const RAW=[
+["Rudaw","هەواڵ","RD","https://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8"],
+["Kurdistan 24","هەواڵ","K24","https://hlspackager.akamaized.net/live/DB/K24/HLS/K24.m3u8"],
+["NRT TV","هەواڵ","NRT","https://media.streambrothers.com:1936/8226/8226/playlist.m3u8"],
+["Kurdsat HD","گشتی","KS","https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8"],
+["Kurdsat News","هەواڵ","KN","https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8"],
+["Channel 8 Kurdish","هەواڵ","C8","https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8"],
+["Kurdistan TV","گشتی","KT","https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8"],
+["AVA Media","گشتی","AVA","https://familyhls.avatv.live/hls/stream.m3u8"],
+["Waar TV","گشتی","WR","https://hlspackager.akamaized.net/live/DB/WAAR_HD/HLS/WAAR_HD.m3u8"],
+["KurdMax","فیلم و زنجیرە","KM","https://6476e46b58f91.streamlock.net/liveTrans/KURDB3388/chunklist_w2060950536.m3u8"],
+["KurdMax Show","فیلم و زنجیرە","KMS","https://6476e46b58f91.streamlock.net/liveTrans/SHOWS123/chunklist_w472715186.m3u8"],
+["Payam TV","گشتی","PY","https://hlspackager.akamaized.net/live/DB/PAYAM_TV/HLS/PAYAM_TV.m3u8"],
+["Gali Kurdistan","گشتی","GK","https://live.host247.net/gk/gksat/playlist.m3u8"],
+["Zarok TV","منداڵان","ZK","https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8"],
+["TRT Kurdi","گشتی","TRT","https://tv-trtkurdi.medya.trt.com.tr/master.m3u8"],
+["Ronahi TV","کلتوور","RO","https://hlspackager.akamaized.net/live/DB/RONAHI_TV/HLS/RONAHI_TV.m3u8"],
+["Sterk TV","کلتوور","ST","https://hlspackager.akamaized.net/live/DB/STERK_TV/HLS/STERK_TV.m3u8"],
+["Rojava TV","گشتی","RJ","https://hlspackager.akamaized.net/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8"],
+["Mixkurdy","مۆسیقا","MX","https://avr.host247.net/live/Mix-kurdy/playlist.m3u8"],
+["Afarin Baxcha","منداڵان","AB","https://5dcabf026b188.streamlock.net/afarinTV/livestream/playlist.m3u8"],
+["Afarin TV","منداڵان","AF","https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8"],
+["Med Muzik","مۆسیقا","MM","https://54.36.110.140/live3/live3.m3u8"],
+["Jin TV","کلتوور","JN","https://live.jintv.org/medialive/jintv.m3u8"],
+["Komala TV","کلتوور","KO","https://komhls.wns.live/hls/stream.m3u8"],
+["Cira TV","کلتوور","CI","https://hlspackager.akamaized.net/live/DB/CIRA_TV/HLS/CIRA_TV.m3u8"],
+["Sercem TV","کلتوور","SC","https://canli.sercemtv.com.tr/hls/0/stream.m3u8"],
+["Amozhgary TV","فێرکاری","AM","https://app-live.org/live/3268334b/index.m3u8"],
+["Avar TV","گشتی","AV","https://avr.host247.net/live/AvarTv/playlist.m3u8"],
+["Eman TV","گشتی","EM","https://avr.host247.net/live/emantv/playlist.m3u8"],
+["Farmoda TV","گشتی","FM","https://avr.host247.net/live/FarmodaTV/playlist.m3u8"],
+["Kurd Channel","گشتی","KC","https://kurdchhls.wns.live/hls/stream.m3u8"]
+];
+const LG=[["all","هەموو یاریەکان"],["esp.1","لالیگا"],["eng.1","پریمیەر لیگ"],["ita.1","سێریا ئا"],["ger.1","بوندسلیگا"],["fra.1","لیگ ١"],["uefa.champions","چامپیۆنز لیگ"],["uefa.europa","یوروپا لیگ"],["ksa.1","خولی سعودیە"],["esp.copa_del_rey","جامی پاشا"],["eng.fa","FA Cup"],["fifa.cwc","جامی جیهانی یانەکان"]];
+const $=i=>document.getElementById(i),esc=x=>String(x??"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";"),safe=u=>/^https:/.test(u)?esc(u):"#";
+const J=a=>`https://live-hls-web-${a.toLowerCase()}.getaj.net/${a}/index.m3u8`,DW=(n,i)=>`https://dwamdstream${n}.akamaized.net/hls/live/${i}/dwstream${n}/index.m3u8`,F=l=>`https://static.france24.com/live/F24_${l}_HI_HLS/live_web.m3u8`;
+const MORE=[["الجزيرة","هەواڵ",J("AJA")],["Al Jazeera English","هەواڵ",J("AJE")],["الجزيرة مباشر","هەواڵ",J("AJM")],["DW عربية","هەواڵ",DW(103,2015526)],["DW English","هەواڵ",DW(102,2015525)],["France 24 عربي","هەواڵ",F("AR")],["France 24 English","هەواڵ",F("EN")],["الجزيرة الوثائقية","دۆکیۆمێنتاری",J("AJD")],["Red Bull TV","وەرزش","https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8"]];
+const CH=[],key=n=>n.toLowerCase().replace(/\b(tv|hd|sd|kurdish)\b|[^a-z0-9\u0600-\u06ff]/g,"");
+function add(n,c,u,g,w){const x=CH.find(a=>key(a.n)==key(n));if(x){x.g=x.g||g;if(!x.u.includes(u))x.u.push(u)}else CH.push({n,c,g,w,u:[u]})}
+RAW.forEach(a=>add(a[0],a[1],a[3]));MORE.forEach(a=>add(...a));
+const W="https://6476e46b58f91.streamlock.net/liveTrans/";
+[["KurdMax","فیلم و زنجیرە",W+"KURDB3388/playlist.m3u8"],["KurdMax Show","فیلم و زنجیرە",W+"SHOWS123/playlist.m3u8"],["4 Kurd","مۆسیقا","https://4kuhls.persiana.live/hls/stream.m3u8"],["Ilke TV","گشتی","https://stream.ilketv.com.tr/hls/ilkecanli.m3u8"],["Rudaw","هەواڵ","https://live.rudaw.net/hls/rudaw-tv/master.m3u8"],["AVA Media","گشتی","https://hlspackager.akamaized.net/live/DB/AVA_TV/HLS/AVA_TV-avc1_2500000=10002,mp4a_128000=20000.m3u8"]].forEach(a=>add(...a));
+const P="https://hlspackager.akamaized.net/live/DB/",I="https://imn-live.esite-lab.com/hls/";
+[["Al Iraqia Kurdish","گشتی",I+"iraqia-kurdish.m3u8"],["Zagros TV","گشتی",P+"ZAGROS_TV/HLS/ZAGROS_TV.m3u8"],["Zagros TV","گشتی","https://5a3ed7a72ed4b.streamlock.net/zagrostv/SMIL:myStream.smil/playlist.m3u8"],["Zarok TV Sorani","منداڵان","https://zindisorani.zaroktv.com.tr/hls/stream.m3u8"],["Al Iraqia Sport","وەرزش",I+"iraqia-sports-1.m3u8"],["Waar TV","گشتی","https://live.kwikmotion.com/waarmedialive/waarmedia.smil/waarmediapublish/waarmedia_source/chunks.m3u8"],["Payam TV","گشتی","https://media2.streambrothers.com:1936/8218/8218/playlist.m3u8"]].forEach(a=>add(...a));
+add("KurdMax 2","فیلم و زنجیرە","https://6476e46b58f91.streamlock.net/liveTrans/KURDS2211/playlist.m3u8");
+add("TRT Spor","وەرزش","https://tv-trtspor1.medya.trt.com.tr/master.m3u8");
+const CAT=s=>[["News","هەواڵ"],["Documentary","دۆکیۆمێنتاری"],["Movies","فیلم و زنجیرە"],["Series","فیلم و زنجیرە"],["Sports","وەرزش"],["Kids","منداڵان"],["Animation","منداڵان"],["Music","مۆسیقا"],["Religious","ئایینی"],["Education","فێرکاری"],["Culture","کلتوور"]].find(a=>s.includes(a[0]))?.[1]||"گشتی";
+let cat="هەمووی",view="home",cur,hls,lg="all",day=0,seq=0,timer,wd,showDead=false;
+let fav=new Set();try{fav=new Set(JSON.parse(localStorage.getItem("atv_fav")||"[]"))}catch(e){}
+const mse=window.Hls&&Hls.isSupported();
+const chips=(a,v,k)=>'<div class="chips">'+a.map(([x,t])=>`<button data-${k}="${x}" class="${x==v?"on":""}">${t}</button>`).join("")+'</div>';
+const card=c=>{const i=CH.indexOf(c),t=esc(c.n.slice(0,3));return `<button class="card" data-p="${i}"><span class="th" style="background:linear-gradient(135deg,hsl(${i*47%360} 60% 40%),hsl(${i*47%360+40} 60% 18%))">${c.g?`<img src="${safe(c.g)}" alt="${t}" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(this.alt)">`:t}<em class="${c.ok?'':'w'}">${c.ok?'LIVE':'···'}</em></span><span><b>${fav.has(c.n)?"★ ":""}${esc(c.n)}</b><small>${esc(c.c)}</small></span></button>`};
+const alive=()=>CH.filter(c=>!c.dead);
+const ORD=["هەواڵ","فیلم و زنجیرە","گشتی","وەرزش","دۆکیۆمێنتاری","منداڵان","مۆسیقا","کلتوور","فێرکاری","ئایینی"],FILM=ORD[1];
+function cats(){const k=view=="home"?cat:view,have=new Set(alive().map(c=>c.c));$("cats").innerHTML=["هەمووی",...ORD.filter(x=>have.has(x)),"★ دڵخواز"].map(x=>`<button data-c="${x}" class="${k==x?"on":""}">${x==FILM?"🎬 ":""}${x}</button>`).join("")+[["sport","⚽ ئەنجامی یاریەکان"],["news","📰 مانشێتی هەواڵ"]].map(([v,t])=>`<button data-v="${v}" class="${k==v?"on":""}">${t}</button>`).join("")}
+const sec=(t,a)=>a.length?`<h2>${t}</h2><div class="grid">${a.map(card).join("")}</div>`:"";
+function films(A){const F=A.filter(c=>c.c==FILM),W=F.filter(c=>c.w),used=new Set;
+const G=[["💥 ئەکشن",/action|thrill|crime|adventure|western|hero/i],["😂 کۆمیدی",/comedy|laugh|sitcom/i],["📺 زنجیرە و دراما",/series|drama|show|mystery/i],["🎬 فیلم",/./]];
+const S=["Kurdsat HD","Waar TV","Zagros TV","Gali Kurdistan","Kurdistan TV","AVA Media"];
+return sec("کوردی",F.filter(c=>!c.w))+sec("کەناڵی گشتیی کوردی (زنجیرە و بەرنامە)",A.filter(c=>S.includes(c.n)))+G.map(([t,r])=>sec(t,W.filter(c=>!used.has(c)&&r.test(c.n)&&used.add(c)))).join("")}
+function lists(){cats();const q=$("q").value.trim().toLowerCase(),A=alive().filter(c=>c.n.toLowerCase().includes(q));
+if(view=="home")$("view").innerHTML=q?sec("ئەنجامی گەڕان",A):cat=="هەمووی"?ORD.map(k=>sec(k,A.filter(c=>c.c==k&&!c.w))).join(""):cat==FILM?films(A):cat=="وەرزش"?sec("وەرزش: کوردی و ناوچەیی",A.filter(c=>c.c==cat&&!c.w))+sec("وەرزش: جیهانی",A.filter(c=>c.c==cat&&c.w)):sec(cat,A.filter(c=>cat[0]=="★"?fav.has(c.n):c.c==cat));
+if(view=="home"){const V=$("view"),X=CH.filter(c=>c.dead);if(cat=="هەمووی"&&!q)V.insertAdjacentHTML("afterbegin",`<div class="hero"><b>Ahmad tv</b><span>${CH.filter(c=>c.ok).length} کەناڵ ئامادەی پەخشی ڕاستەوخۆن</span></div>`);V.insertAdjacentHTML("beforeend",(showDead?sec("ئێستا کار ناکەن",X):"")+`<p><button id="re">↻ دووبارە پشکنین</button> <button id="dd">${showDead?"شاردنەوەی":"پیشاندانی"} وەستاوەکان (${X.length})</button></p>`)}
+if(view=="watch")$("rel").innerHTML=alive().filter(c=>c!=cur).sort((a,b)=>(b.c==cur.c)-(a.c==cur.c)).slice(0,30).map(card).join("")}
+function kill(){clearTimeout(wd);if(hls){hls.destroy();hls=null}}
+function start(i){kill();const v=$("v"),u=cur.u[i];if(!u){$("msg").innerHTML='ئەم کەناڵە ئێستا کار ناکات <button id="rt">↻ دووبارە</button>';return}
+$("msg").textContent="پەیوەست دەبێت…";v.onplaying=()=>{clearTimeout(wd);$("msg").textContent=""};wd=setTimeout(()=>{if(v.isConnected&&v.readyState<3)start(i+1)},20000);
+const go=()=>v.play().catch(()=>{v.muted=true;v.play().catch(()=>{})});
+if(!mse){v.onerror=()=>start(i+1);v.src=u;go();return}
+let fixed=false;hls=new Hls();hls.on(Hls.Events.MANIFEST_PARSED,()=>{hls.startLevel=hls.levels.length-1;if(cfg.hq)hls.nextLevel=hls.levels.length-1;$("ql").innerHTML='<option value="-1">کوالێتی: خۆکار</option>'+hls.levels.map((l,n)=>`<option value="${n}">${l.height?l.height+"p":Math.round(l.bitrate/1000)+"k"}</option>`).join("");if(cfg.hq)$("ql").value=hls.levels.length-1;go()});
+hls.on(Hls.Events.ERROR,(_,d)=>{if(!d.fatal)return;if(d.type==Hls.ErrorTypes.MEDIA_ERROR&&!fixed){fixed=true;hls.recoverMediaError()}else start(i+1)});hls.loadSource(u);hls.attachMedia(v)}
+function show(v){kill();view=v;seq++;if(v!="home"&&!history.state)history.pushState(1,"");const V=$("view");
+if(v=="watch"){V.innerHTML=`<div class="watch"><div><div class="frame"><video id="v" controls autoplay playsinline></video></div><h2>${esc(cur.n)}</h2><div class="bar"><span class="liv">● ڕاستەوخۆ</span><select id="ql"><option>کوالێتی: خۆکار</option></select><button id="fv">${fav.has(cur.n)?"★ زیادکرا":"☆ دڵخواز"}</button><button id="fs">⛶ شاشەی تەواو</button></div><p id="msg" class="mu"></p></div><div id="rel"></div></div>`;$("ql").onchange=e=>{if(hls)hls.currentLevel=+e.target.value};start(0)}
+if(v=="sport"){V.innerHTML='<p>لەسەر 🔕ی تەنیشت یاری دابگرە بۆ ئاگادارکردنەوە. <button id="tn">تاقیکردنەوەی فیکە</button></p>'+chips(LG,lg,"l")+chips([[-1,"دوێنێ"],[0,"ئەمڕۆ"],[1,"سبەی"]],day,"d")+'<div class="list" id="sc"></div><h2>ڕیزبەندی</h2><div class="list" id="st"></div><h2>هەواڵی وەرزشی</h2><div class="list" id="sn"></div>';scores();table();snews()}
+if(v=="news"){V.innerHTML='<div class="list" id="nw"></div>';news()}
+if(v=="set")drawSet();if(v=="acc"){drawAcc();initAuth().catch(()=>{})}lists();scrollTo(0,0)}
+async function load(id,url,fn){const s=seq,box=$(id);if(!box.innerHTML)box.innerHTML='<div class="row mu">باردەکرێت…</div>';try{const r=await fetch(url);if(!r.ok)throw 0;const h=fn(await r.json());if(s==seq)box.innerHTML=h||'<div class="row mu">هیچ نییە</div>'}catch(e){if(s==seq)box.innerHTML='<div class="row mu">نەتوانرا بهێنرێت، ئینتەرنێتەکەت بپشکنە</div>'}}
+const link=(t,u,m)=>`<a class="row" dir="auto" target="_blank" rel="noopener" href="${safe(u)}"><span>${esc(t)}<br><span class="mu">${esc(m||"")}</span></span></a>`;
+const news=()=>load("nw","https://api.rss2json.com/v1/api.json?rss_url="+encodeURIComponent("https://feeds.bbci.co.uk/arabic/rss.xml"),j=>j.items.map(a=>link(a.title,a.link,a.pubDate+" UTC")).join(""));
+const E="https://site.api.espn.com/apis/",L=()=>lg=="all"?"esp.1":lg;
+function scores(){const d=new Date(Date.now()+day*864e5),ds=d.getFullYear()+String(d.getMonth()+1).padStart(2,"0")+String(d.getDate()).padStart(2,"0");
+load("sc",E+`site/v2/sports/soccer/${lg}/scoreboard?limit=300&dates=${ds}`,j=>j.events.map(e=>{const c=e.competitions[0].competitors,h=c.find(x=>x.homeAway=="home"),a=c.find(x=>x.homeAway=="away"),st=e.status.type.state,T=x=>`<img src="${safe(x.team.logo||"")}" alt=""> ${esc(x.team.shortDisplayName)}`;
+return `<div class="row m" dir="ltr"><span>${T(h)}</span><span class="sc ${st=="in"?"liv":""}">${st=="pre"?new Date(e.date).toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"}):esc(h.score)+" - "+esc(a.score)}<br><small>${st=="in"?"● "+esc(e.status.displayClock):st=="post"?"FT":""}</small></span><span>${T(a)}</span><button data-n="${e.id}">${follow.has(e.id)?"🔔":"🔕"}</button></div>`}).join(""))}
+const table=()=>load("st",E+`v2/sports/soccer/${L()}/standings`,j=>(j.children||[]).flatMap(g=>g.standings.entries).map(e=>{const v=n=>(e.stats.find(s=>s.name==n)||{}).displayValue??"";return `<div class="row" dir="ltr"><span>${esc(v("rank"))}. ${esc(e.team.displayName)}</span><span>${esc(v("gamesPlayed"))} P · <b>${esc(v("points"))}</b></span></div>`}).join(""));
+const snews=()=>load("sn",E+`site/v2/sports/soccer/${L()}/news`,j=>j.articles.map(a=>link(a.headline,a.links?.web?.href,a.description)).join(""));
+
+document.onclick=e=>{if(e.target.closest("#home")){cat="هەمووی";$("q").value="";return show("home")}const b=e.target.closest("button");if(!b)return;const d=b.dataset;
+if(d.p){cur=CH[d.p];show("watch")}else if(d.c){cat=d.c;show("home")}else if(d.v)show(d.v);else if(d.l){lg=d.l;show("sport")}else if(d.d){day=+d.d;show("sport")}
+else if(b.id=="fv"){fav.has(cur.n)?fav.delete(cur.n):fav.add(cur.n);b.textContent=fav.has(cur.n)?"★ زیادکرا":"★ دڵخواز";try{localStorage.setItem("atv_fav",JSON.stringify([...fav]))}catch(x){}}
+else if(d.n){follow.has(d.n)?follow.delete(d.n):follow.add(d.n);b.textContent=follow.has(d.n)?"🔔":"🔕";delete seen[d.n];try{localStorage.setItem("atv_follow",JSON.stringify([...follow]))}catch(x){}window.Notification&&Notification.requestPermission();matchWatch()}else if(b.id=="tn"){window.Notification&&Notification.requestPermission();notify("start","یاری دەستی پێکرد","ئەمە تاقیکردنەوەیە")}else if(d.s){cfg[d.s]=isNaN(d.o)?d.o:+d.o;try{localStorage.setItem("atv_cfg",JSON.stringify(cfg))}catch(x){}apply();drawSet();window.Notification&&Notification.requestPermission();matchWatch()}else if(d.a)account(d.a);else if(b.id=="rt")start(0);else if(b.id=="dd"){showDead=!showDead;lists()}else if(b.id=="re"){CH.forEach(c=>c.dead=c.ok=false);lists();run()}else if(b.id=="fs"){const v=$("v");(v.requestFullscreen||v.webkitEnterFullscreen)?.call(v)}};
+$("q").oninput=()=>view=="home"?lists():show("home");
+async function ok(u){const a=new AbortController(),t=setTimeout(()=>a.abort(),12000);try{const r=await fetch(u,{signal:a.signal});const y=r.ok;a.abort();return y}catch(e){return !mse}finally{clearTimeout(t)}}
+const redraw=()=>{if(!timer)timer=setTimeout(()=>{timer=0;if(view=="home"||view=="watch")lists()},700)};
+async function check(c){for(let i=0;i<c.u.length;i++)if(await ok(c.u[i])){c.u.unshift(c.u.splice(i,1)[0]);c.dead=false;c.ok=true;return redraw()}c.dead=true;c.ok=false;redraw()}
+function run(){const todo=[...CH];for(let i=0;i<8;i++)(async()=>{while(todo.length)await check(todo.shift())})()}
+window.onpopstate=()=>{if(view!="home")show("home")};
+async function pl(url,film,k){try{const t=await(await fetch(url)).text();let m,n=0;for(const line of t.split("\n")){const s=line.trim();if(s.startsWith("#EXTINF"))m=[s.slice(s.lastIndexOf(",")+1).replace(/\s*[\[(].*?[\])]/g,""),film?(k||FILM):CAT((s.match(/group-title="([^"]*)"/)||[])[1]||""),(s.match(/tvg-logo="(https:[^"]+)"/)||[])[1]];else if(m&&s&&s[0]!="#"){if(s.startsWith("https:")&&(!film||(n<100&&!/espa|latino|deutsch|italia|fran[cç]|brasil|polska|nordic/i.test(m[0])&&/^https:\/\/[^\/]*(amagi\.tv|wurl\.com|wurl\.tv|ottera\.tv)[\/:]/.test(s)))){n++;add(m[0],m[1],s,m[2],film)}m=null}}}catch(e){}}
+async function boot(){show("home");const I="https://iptv-org.github.io/iptv/";await pl(I+"languages/kur.m3u");await pl("https://raw.githubusercontent.com/streamline-iptv/iptv-playlists/dist/languages/kur.m3u");await pl(I+"categories/movies.m3u",true);await pl(I+"categories/series.m3u",true);
+await pl("https://redin14.github.io/kurdish-tv-playlist/playlist.m3u");await pl(I+"categories/sports.m3u",true,"وەرزش");
+if(view=="home")lists();run()}
+let follow=new Set(),seen={},AC;
+try{follow=new Set(JSON.parse(localStorage.getItem("atv_follow")||"[]"))}catch(x){}
+const audio=()=>{try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();AC.resume()}catch(x){}};
+addEventListener("pointerdown",audio);
+function tone(f,t,len,trill){if(!AC)return;const s=AC.currentTime+t,o=AC.createOscillator(),g=AC.createGain();o.frequency.value=f;g.gain.value=.3;
+if(trill){const l=AC.createOscillator(),m=AC.createGain();l.frequency.value=35;m.gain.value=180;l.connect(m);m.connect(o.frequency);l.start(s);l.stop(s+len)}o.connect(g);g.connect(AC.destination);o.start(s);o.stop(s+len)}
+const SND={whistle:()=>{tone(2800,0,.35,1);tone(2800,.5,.8,1)},goal:()=>{[523,659,784,1047].forEach((f,i)=>tone(f,i*.16,i<3?.15:.6))},card:()=>tone(2800,0,.3,1)};
+const cfg={mode:"auto",color:0,flag:1,hq:1,all:0,start:1,goal:1,card:1,foul:1,end:1,sound:1};
+try{Object.assign(cfg,JSON.parse(localStorage.getItem("atv_cfg")||"{}"))}catch(x){}
+const COL=[["#ed2024","#278e43"],["#2563eb","#0891b2"],["#7c3aed","#db2777"],["#d97706","#92400e"],["#e11d48","#ec4899"]];
+function apply(){const R=document.documentElement;R.dataset.mode=cfg.mode;R.dataset.flag=cfg.flag;R.style.setProperty("--a1",COL[cfg.color][0]);R.style.setProperty("--a2",COL[cfg.color][1])}
+apply();
+function drawSet(){const row=(t,k,o=[[1,"کراوە"],[0,"داخراو"]])=>`<h3>${t}</h3><div class="chips">${o.map(([v,n,s=""])=>`<button data-s="${k}" data-o="${v}" class="${cfg[k]==v?"on":""}" style="${s}">${n}</button>`).join("")}</div>`;
+$("view").innerHTML='<div class="box">'+row("ڕووکار","mode",[["auto","خۆکار"],["dark","🌙 تاریک"],["light","☀️ سپی"]])+row("ڕەنگ","color",COL.map((c,i)=>[i,"⬤⬤",`color:${c[0]}`]))+row("ئاڵا لە باگراوند","flag")+row("کوالێتی ڤیدیۆ","hq",[[1,"بەرزترین"],[0,"خۆکار"]])+row("ئاگادارکردنەوەی هەموو یارییە گەورەکان","all")+[["start","دەستپێکردنی یاری"],["goal","گۆڵ"],["card","کارت"],["foul","فاول و پەنارتی (یارییە 🔔کراوەکان)"],["end","کۆتایی یاری"],["sound","دەنگ"]].map(([k,t])=>row(t,k)).join("")+'<button id="tn">تاقیکردنەوەی فیکە</button></div>'}
+async function notify(k,t,b){if(!cfg[k])return;audio();if(cfg.sound)SND[k=="goal"?"goal":k=="start"||k=="end"?"whistle":"card"]();navigator.vibrate&&navigator.vibrate([200,100,200]);const x=document.createElement("div");x.textContent=t+" · "+b;$("toast").append(x);setTimeout(()=>x.remove(),9000);
+try{if(Notification.permission=="granted")(await navigator.serviceWorker.ready).showNotification(t,{body:b,icon:"icon-192.png",tag:t+b})}catch(e){}}
+const json=async u=>{try{return await(await fetch(E+"site/v2/sports/soccer/"+u)).json()}catch(x){return{}}},last={};
+async function fouls(id,name){const c=(await json("all/summary?event="+id)).commentary;if(!c)return;if(id in last)c.filter(x=>+x.sequence>last[id]&&/^foul by|penalty/i.test(x.text)&&!/^goal/i.test(x.text)).slice(-4).forEach(x=>notify("foul",/penalty/i.test(x.text)?"⚠️ پەناڵتی":"فاول",name+" · "+x.text));last[id]=Math.max(0,...c.map(x=>+x.sequence||0))}
+let busy=false;
+async function matchWatch(){if(busy||(!follow.size&&!cfg.all))return;busy=true;try{const get=async l=>(await json(l+"/scoreboard?limit=300")).events||[],m=new Map();
+(await get("all")).forEach(e=>follow.has(e.id)&&m.set(e.id,e));
+if(cfg.all)(await Promise.all(["esp.1","eng.1","ita.1","ger.1","fra.1","uefa.champions","ksa.1"].map(get))).flat().forEach(e=>m.set(e.id,e));
+for(const e of m.values()){const c=e.competitions[0],H=c.competitors.find(x=>x.homeAway=="home"),A=c.competitors.find(x=>x.homeAway=="away"),st=e.status.type.state,o=seen[e.id],all=c.details||[],g=+H.score+ +A.score,name=`${H.team.shortDisplayName} ${H.score} - ${A.score} ${A.team.shortDisplayName}`;
+const who=d=>[name,d&&d.athletesInvolved&&d.athletesInvolved[0]&&d.athletesInvolved[0].displayName,d&&d.clock&&d.clock.displayValue].filter(Boolean).join(" · ");
+if(o){const fresh=all.slice(o.n);
+if(o.st=="pre"&&st=="in")notify("start","یاری دەستی پێکرد",name);
+if(g>o.g){const d=fresh.find(d=>d.scoringPlay);notify("goal",d&&d.penaltyKick?"⚽ گۆڵ بە پەناڵتی!":"⚽ گۆڵ!",who(d))}
+if(g<o.g)notify("goal","گۆڵ هەڵوەشایەوە",name);
+fresh.forEach(d=>{if(d.redCard)notify("card","🟥 کارتی سوور",who(d));else if(d.yellowCard)notify("card","🟨 کارتی زەرد",who(d))});
+if(o.st=="in"&&st=="post")notify("end","یاری کۆتایی هات",name)}
+seen[e.id]={st,g,n:all.length};
+if(cfg.foul&&follow.has(e.id)&&st=="in")await fouls(e.id,name)}}finally{busy=false}}
+matchWatch();setInterval(matchWatch,15000);
+const FB=null;
+let au,conf,cap;
+const addJs=s=>new Promise((ok,no)=>{const e=document.createElement("script");e.src=s;e.onload=ok;e.onerror=no;document.head.append(e)});
+async function initAuth(){if(!FB||au)return;const B="https://www.gstatic.com/firebasejs/10.14.1/firebase-";await addJs(B+"app-compat.js");await addJs(B+"auth-compat.js");firebase.initializeApp(FB);au=firebase.auth();au.onAuthStateChanged(()=>view=="acc"&&drawAcc())}
+function drawAcc(){const V=$("view"),u=au&&au.currentUser;cap&&cap.clear();cap=null;
+if(!FB){V.innerHTML='<div class="box"><h3>ئەکاونت</h3><p>ئەم بەشە ئامادەیە، بەڵام هێشتا بە Firebase نەبەستراوەتەوە.</p></div>';return}
+V.innerHTML=u?`<div class="box"><h3>بەخێربێیت</h3><p dir="ltr">${esc(u.email||u.phoneNumber)}</p><button data-a="out">چوونە دەرەوە</button></div>`:`<div class="box"><h3>بە ئیمەیڵ</h3><input class="f" id="em" type="email" placeholder="ئیمەیڵ"><input class="f" id="pw" type="password" placeholder="وشەی نهێنی (لانیکەم 6)"><button data-a="new">دروستکردنی ئەکاونت</button> <button data-a="in">چوونە ژوورەوە</button> <button data-a="reset">وشەی نهێنیم لەبیرچووە</button><h3>بە ژمارەی مۆبایل</h3><input class="f" id="ph" type="tel" dir="ltr" placeholder="+9647XXXXXXXXX"><button data-a="sms">ناردنی کۆد</button><div id="cap"></div><input class="f" id="cd" inputmode="numeric" placeholder="کۆدی SMS"><button data-a="ver">پشتڕاستکردنەوە</button><p id="am" role="status"></p></div>`}
+async function account(a){const v=i=>$(i).value.trim(),say=t=>{if($("am"))$("am").textContent=t};try{await initAuth();
+if(a=="new")await au.createUserWithEmailAndPassword(v("em"),$("pw").value);
+if(a=="in")await au.signInWithEmailAndPassword(v("em"),$("pw").value);
+if(a=="reset"){await au.sendPasswordResetEmail(v("em"));say("لینک نێردرا بۆ ئیمەیڵەکەت")}
+if(a=="out")await au.signOut();
+if(a=="sms"){cap&&cap.clear();cap=new firebase.auth.RecaptchaVerifier("cap",{size:"invisible"});conf=await au.signInWithPhoneNumber(v("ph"),cap);say("کۆد نێردرا")}
+if(a=="ver")await conf.confirm(v("cd"))}catch(e){say("نەکرا: "+(e.code||e.message))}}
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+boot();
+setInterval(()=>{if(view=="sport")scores()},30000);setInterval(()=>{if(view=="news")news()},300000);
+</script></body></html>
